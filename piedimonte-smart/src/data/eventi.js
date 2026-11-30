@@ -1,0 +1,80 @@
+// DATI D'ESEMPIO: eventi verosimili per mostrare il funzionamento della bacheca.
+// Vanno sostituiti con eventi reali e verificati (Comune, Pro Loco, Ente Parco).
+// Formato date: AAAA-MM-GG. "dataFine" è facoltativa per gli eventi di più giorni.
+
+export const CATEGORIE_EVENTI = ['Natura', 'Tradizioni', 'Cultura', 'Sport']
+
+export const eventi = [
+  {
+    id: 'mercatini-natale',
+    titolo: 'Mercatini di Natale nel centro storico',
+    data: '2026-12-08',
+    dataFine: '2026-12-08',
+    ora: '10:00 - 21:00',
+    luogo: 'Piazza Roma, Piedimonte Matese',
+    categoria: 'Tradizioni',
+    descrizione: 'Bancarelle di artigianato locale, prodotti tipici del Matese e animazione per i più piccoli.',
+    gratuito: true,
+  },
+  {
+    id: 'ciaspolata-miletto',
+    titolo: 'Ciaspolata verso Monte Miletto',
+    data: '2026-12-13',
+    ora: '08:30',
+    luogo: 'Campitello Matese (partenza dal piazzale)',
+    categoria: 'Natura',
+    descrizione: 'Escursione guidata con le racchette da neve, adatta a chi ha un minimo di allenamento. Prenotazione obbligatoria.',
+    gratuito: false,
+  },
+  {
+    id: 'concerto-natale',
+    titolo: 'Concerto di Natale',
+    data: '2026-12-20',
+    ora: '19:00',
+    luogo: 'Chiesa di Santa Maria Maggiore, Piedimonte Matese',
+    categoria: 'Cultura',
+    descrizione: 'Coro e orchestra del territorio con brani della tradizione natalizia.',
+    gratuito: true,
+  },
+  {
+    id: 'presepe-vivente',
+    titolo: 'Presepe vivente',
+    data: '2026-12-26',
+    dataFine: '2027-01-06',
+    ora: '17:00 - 21:00',
+    luogo: 'Borgo di San Gregorio Matese',
+    categoria: 'Tradizioni',
+    descrizione: 'Rievocazione della natività tra i vicoli del borgo, con antichi mestieri e degustazioni.',
+    gratuito: true,
+  },
+  {
+    id: 'falo-sant-antonio',
+    titolo: "Falò di Sant'Antonio Abate",
+    data: '2027-01-17',
+    ora: '18:30',
+    luogo: 'Piedimonte Matese',
+    categoria: 'Tradizioni',
+    descrizione: 'Il tradizionale falò con benedizione degli animali, musica popolare e piatti tipici.',
+    gratuito: true,
+  },
+  {
+    id: 'birdwatching-lago',
+    titolo: 'Birdwatching al Lago del Matese',
+    data: '2027-02-07',
+    ora: '09:00',
+    luogo: 'Lago del Matese, sponda di San Gregorio',
+    categoria: 'Natura',
+    descrizione: "Passeggiata con una guida naturalistica per osservare l'avifauna svernante. Portare binocolo e scarpe da trekking.",
+    gratuito: false,
+  },
+  {
+    id: 'trekking-torano',
+    titolo: 'Trekking alle sorgenti del Torano',
+    data: '2027-03-21',
+    ora: '09:30',
+    luogo: 'Piedimonte Matese (ritrovo in Piazza Carmine)',
+    categoria: 'Sport',
+    descrizione: 'Percorso facile di circa 6 km lungo il fiume, adatto anche alle famiglie.',
+    gratuito: true,
+  },
+]

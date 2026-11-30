@@ -1,0 +1,58 @@
+{
+  "infoIsolaEcologica": {
+    "indirizzo": "Via Canneti - Deposito Automezzi",
+    "ritiroSacchetti": "Mar-Ven 07:00-10:00 (Lun 07:00-10:00 Postazione mobile Piazza Cappello)",
+    "numeroVerde": "800 993 982"
+  },
+  "calendarioSettimanale": [
+    {
+      "giornoId": 0,
+      "giorno": "Domenica (Sera)",
+      "rifiuto": "Organico (Umido)",
+      "colore": "#8B4513",
+      "nota": "Esporre dopo le 20:00 per il ritiro del lunedì mattina"
+    },
+    {
+      "giornoId": 1,
+      "giorno": "Lunedì (Sera)",
+      "rifiuto": "Secco Residuo (Indifferenziato)",
+      "colore": "#6B7280",
+      "nota": "Sacchetto trasparente/semitrasparente"
+    },
+    {
+      "giornoId": 2,
+      "giorno": "Martedì (Sera)",
+      "rifiuto": "Organico + Carta e Cartone",
+      "colore": "#2563EB",
+      "nota": "Separare l'umido dai cartoni piegati"
+    },
+    {
+      "giornoId": 3,
+      "giorno": "Mercoledì (Sera)",
+      "rifiuto": "Plastica e Metalli (Multimateriale)",
+      "colore": "#EAB308",
+      "nota": "Svuotare e schiacciare le bottiglie"
+    },
+    {
+      "giornoId": 4,
+      "giorno": "Giovedì (Sera)",
+      "rifiuto": "Organico (Umido)",
+      "colore": "#8B4513",
+      "nota": "Usare solo sacchetti biodegradabili"
+    },
+    {
+      "giornoId": 5,
+      "giorno": "Venerdì (Sera)",
+      "rifiuto": "Vetro",
+      "colore": "#16A34A",
+      "nota": "Conferire senza tappi o buste di plastica"
+    },
+    {
+      "giornoId": 6,
+      "giorno": "Sabato (Sera)",
+      "rifiuto": "Nessun ritiro domenica mattina",
+      "colore": "#9CA3AF",
+      "nota": "Non esporre mastelli il sabato sera"
+    }
+  ]
+}

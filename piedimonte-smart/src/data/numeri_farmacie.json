@@ -1,0 +1,51 @@
+{
+  "farmacie": [
+    {
+      "nome": "Farmacia Del Sannio (Dr. Petella)",
+      "indirizzo": "Viale della Libertà, 2/8 - Piedimonte Matese",
+      "telefono": "0823911261",
+      "orarioStandard": "08:00 - 20:30"
+    },
+    {
+      "nome": "Farmacia Pacella (Dr. Iannitti)",
+      "indirizzo": "Via A. Scorciarini Coppola / Piazza G. Caso, 6 - Piedimonte Matese",
+      "telefono": "0823912929",
+      "orarioStandard": "08:30 - 13:00 / 16:30 - 20:00"
+    }
+  ],
+  "numeriUtili": [
+    {
+      "ente": "Emergenza Unica (Carabinieri / 118)",
+      "numero": "112",
+      "categoria": "Emergenza"
+    },
+    {
+      "ente": "Guardia Medica (Continuità Assistenziale)",
+      "numero": "0823911196",
+      "indirizzo": "Via G. D'Amore",
+      "categoria": "Sanità"
+    },
+    {
+      "ente": "Ospedale / Pronto Soccorso",
+      "numero": "0823544111",
+      "indirizzo": "Via Matese",
+      "categoria": "Sanità"
+    },
+    {
+      "ente": "Municipio Piedimonte Matese",
+      "numero": "0823786433",
+      "indirizzo": "Piazza Francesco De Benedictis",
+      "categoria": "Comune"
+    },
+    {
+      "ente": "Carabinieri Stazione Piedimonte",
+      "numero": "0823786050",
+      "categoria": "Sicurezza"
+    },
+    {
+      "ente": "Numero Verde Ritiro Ingombranti",
+      "numero": "800993982",
+      "categoria": "Rifiuti"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-brand: #0b3d2e;
+  --color-brand-chiaro: #e6f2ed;
+  --color-accento: #facc15;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Testo base più grande per una lettura comoda anche da parte degli anziani */
+html {
+  font-size: 18px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-white text-black antialiased;
+}
+
+/* Focus sempre ben visibile per chi naviga da tastiera */
+:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

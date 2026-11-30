@@ -1,0 +1,40 @@
+{
+  "linkUfficiali": {
+    "orariTreniEAV": "https://eavsrl.it",
+    "orariBusAIR": "https://aircampania.it"
+  },
+  "lineePrincipali": [
+    {
+      "id": "EAV-ALIFANA",
+      "mezzo": "Treno",
+      "operatore": "EAV (MetroCampania NordEst)",
+      "tratta": "Piedimonte Matese - S. Maria C.V. - Caserta - Napoli Centrale",
+      "fermataPartenza": "Piazza Battisti (Stazione Alifana)",
+      "note": "Tratta aggiornata con fermate Caserta RFI, Acerra RFI e Casalnuovo RFI"
+    },
+    {
+      "id": "18-CE",
+      "mezzo": "Bus",
+      "operatore": "AIR Campania",
+      "tratta": "Piedimonte Matese - Alvignano - Caiazzo - San Leucio - Caserta FS",
+      "fermataPartenza": "Via Vincenzo di Matteo (Deposito) / Piazza Battisti",
+      "note": "Corse feriali dal lunedì al sabato"
+    },
+    {
+      "id": "19-CE",
+      "mezzo": "Bus",
+      "operatore": "AIR Campania",
+      "tratta": "Piedimonte Matese - Formicola - Capua - S. Maria C.V. - Caserta",
+      "fermataPartenza": "Piazza Battisti",
+      "note": "Collegamento via area Monte Maggiore"
+    },
+    {
+      "id": "20-CE",
+      "mezzo": "Bus",
+      "operatore": "AIR Campania",
+      "tratta": "Piedimonte Matese - Gioia Sannitica - Benevento",
+      "fermataPartenza": "Piazza Battisti",
+      "note": "Collegamento diretto via superstrada Caianello-Benevento"
+    }
+  ]
+}
